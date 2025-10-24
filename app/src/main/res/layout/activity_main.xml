@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:padding="32dp">
+
+    <!-- Precio unitario -->
+    <TextView
+        android:id="@+id/tvUnitPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/unit_price"
+        android:textSize="26sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center_horizontal"/>
+
+    <!-- Control de cantidad -->
+    <com.example.practica7.QuantityStepper
+        android:id="@+id/qs"
+        style="?attr/quantityStepperStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:qs_initial="2"
+        app:qs_max="50"
+        app:qs_min="1"
+        app:qs_step="1"
+        app:qs_unitPrice="39.9" />
+
+    <!-- Total -->
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Total: 0.0"
+        android:textSize="26sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center_horizontal"/>
+
+
+
+    <!-- Título del segundo control -->
+    <TextView
+        android:id="@+id/tvTickLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Control Personalizado TickSlider"
+        android:textSize="24sp"
+        android:textColor="@color/black"
+        android:layout_gravity="center_horizontal"/>
+
+    <!-- TickSlider inmediatamente debajo -->
+    <com.example.practica7.ui.TickSlider
+        android:id="@+id/sliderDemo"
+        style="?attr/tickSliderStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:ts_min="0"
+        app:ts_max="200"
+        app:ts_step="10"
+        app:ts_value="50"/>
+</LinearLayout>

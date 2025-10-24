@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        android:id="@+id/bubble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingVertical="6dp"
+        android:paddingHorizontal="12dp"
+        android:textSize="18sp"
+        android:background="@drawable/bg_bubble"
+        android:text="0"
+        android:elevation="4dp"
+        android:textAppearance="?attr/textAppearanceLabelLarge" />
+
+    <SeekBar
+        android:id="@+id/seek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:splitTrack="false"
+        android:thumbTint="?attr/colorPrimary"
+        android:progressTint="?attr/colorPrimary"/>
+</merge>

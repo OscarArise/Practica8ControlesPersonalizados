@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Declaracion de atributos personalizados-->
+    
+    <declare-styleable name="QuantityStepper">
+        <attr name="qs_min" format="integer"/>
+        <attr name="qs_max" format="integer"/>
+        <attr name="qs_step" format="integer"/>
+        <attr name="qs_initial" format="integer"/>
+
+        <attr name="qs_unitPrice" format="float"/>
+        <attr name="qs_buttonIconMinus" format="reference"/>
+        <attr name="qs_buttonIconPlus" format="reference"/>
+        <attr name="qs_tint" format="color|reference"/>
+
+        <attr name="qs_cornerRadius" format="dimension"/>
+        <attr name="qs_buttonSize" format="dimension"/>
+
+<!--        Comportamiento Extra-->
+        <attr name="qs_autoRepeatEnabled" format="boolean"/>
+        <attr name="qs_vibrateOnLimit" format="boolean"/>
+    </declare-styleable>
+
+    <attr name="quantityStepperStyle" format="reference"/>
+
+    <declare-styleable name="TickSlider">
+        <attr name="ts_min" format="float"/>
+        <attr name="ts_max" format="float"/>
+        <attr name="ts_step" format="float"/>
+        <attr name="ts_value" format="float"/>
+        <attr name="ts_labelFormat" format="string"/>
+        <attr name="ts_hapticsEnabled" format="boolean"/>
+        <attr name="ts_animateBubble" format="boolean"/>
+    </declare-styleable>
+
+    <attr name="tickSliderStyle" format="reference"/>
+
+
+</resources>
